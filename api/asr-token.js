@@ -6,7 +6,7 @@ export default async function handler(req, res) {
     return res.status(405).json({ error: 'Method not allowed' });
   }
 
-  const ASR_BASE = 'https://140.113.30.204:8451';
+  const ASR_BASE = 'http://140.113.30.204:8451';
   const username = process.env.ASR_USERNAME;
   const password = process.env.ASR_PASSWORD;
 
