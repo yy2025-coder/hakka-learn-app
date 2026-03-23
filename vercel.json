@@ -1,0 +1,9 @@
+{
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "framework": "vite",
+  "functions": {
+    "api/tts.js": { "maxDuration": 30 },
+    "api/asr-token.js": { "maxDuration": 10 }
+  }
+}
