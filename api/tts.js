@@ -6,7 +6,7 @@ export default async function handler(req, res) {
     return res.status(405).json({ error: 'Method not allowed' });
   }
 
-  const TTS_BASE = 'https://140.113.30.204:8461';
+  const TTS_BASE = 'http://140.113.30.204:8461';
   const username = process.env.TTS_USERNAME;
   const password = process.env.TTS_PASSWORD;
 
